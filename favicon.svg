@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Construct Canvas icon">
+  <rect width="64" height="64" rx="12" fill="#23384f"/>
+  <path d="M17 18h30v8H17z" fill="#f5c542"/>
+  <path d="M17 32h14v14H17z" fill="#54b399"/>
+  <path d="M37 32h10v14H37z" fill="#ef7c54"/>
+  <path d="M31 22v17m6 0H24" stroke="#f7f2ea" stroke-width="4" stroke-linecap="round"/>
+</svg>

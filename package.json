@@ -1,0 +1,19 @@
+{
+  "name": "fun-20260604-c-construct-canvas",
+  "version": "1.0.0",
+  "description": "Local-first construct and operational-definition canvas for research-methods planning.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-static.mjs",
+    "verify:browser": "node scripts/verify-browser.mjs"
+  },
+  "keywords": [
+    "academic-tool",
+    "research-methods",
+    "study-design",
+    "construct-validity",
+    "local-first"
+  ],
+  "license": "MIT"
+}

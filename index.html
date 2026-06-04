@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="A local-first construct and operational-definition canvas for early research-methods planning."
+    >
+    <title>Construct Canvas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="src/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Academic tool · Local-first</p>
+        <h1>Construct Canvas</h1>
+      </div>
+      <div class="topbar__meta" aria-label="Project metrics">
+        <div>
+          <span id="scoreValue">0</span>
+          <small>readiness</small>
+        </div>
+        <div>
+          <span id="rowCount">0</span>
+          <small>constructs</small>
+        </div>
+        <div>
+          <span id="gapCount">0</span>
+          <small>gaps</small>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="input-pane" aria-label="Research inputs">
+        <label for="projectTitle">Working title</label>
+        <input id="projectTitle" type="text" autocomplete="off">
+
+        <label for="questionInput">Research question</label>
+        <textarea id="questionInput" rows="4"></textarea>
+
+        <label for="constructInput">Constructs and variables</label>
+        <textarea id="constructInput" rows="10" spellcheck="false"></textarea>
+
+        <label for="contextInput">Sample, context, and design notes</label>
+        <textarea id="contextInput" rows="7"></textarea>
+
+        <div class="button-row" aria-label="Canvas controls">
+          <button id="buildButton" type="button">Build canvas</button>
+          <button id="sampleButton" type="button" class="secondary">Sample</button>
+          <button id="resetButton" type="button" class="ghost">Clear</button>
+        </div>
+        <p id="statusText" class="status" role="status"></p>
+      </section>
+
+      <section class="output-pane" aria-label="Generated canvas">
+        <div class="summary-band">
+          <div>
+            <strong id="scoreLabel">Draft</strong>
+            <span id="summaryText"></span>
+          </div>
+          <div class="export-actions">
+            <button id="copyButton" type="button" class="secondary">Copy Markdown</button>
+            <button id="downloadMarkdownButton" type="button" class="secondary">Download .md</button>
+            <button id="downloadCsvButton" type="button" class="secondary">Download .csv</button>
+          </div>
+        </div>
+
+        <section class="canvas-block" aria-labelledby="mapHeading">
+          <h2 id="mapHeading">Design map</h2>
+          <div id="mapBoard" class="map-board" data-testid="map-board"></div>
+        </section>
+
+        <section class="canvas-block" aria-labelledby="tableHeading">
+          <h2 id="tableHeading">Operational definitions</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Construct</th>
+                  <th>Role</th>
+                  <th>Measure</th>
+                  <th>Direction</th>
+                  <th>Flags</th>
+                </tr>
+              </thead>
+              <tbody id="variableTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="split-block">
+          <div class="canvas-block">
+            <h2>Design gaps</h2>
+            <ul id="gapList" class="gap-list" data-testid="gap-list"></ul>
+          </div>
+          <div class="canvas-block">
+            <h2>Validity prompts</h2>
+            <div id="promptGrid" class="prompt-grid" data-testid="prompt-grid"></div>
+          </div>
+        </section>
+
+        <section class="canvas-block" aria-labelledby="exportHeading">
+          <h2 id="exportHeading">Markdown export</h2>
+          <textarea id="exportPreview" rows="12" readonly spellcheck="false"></textarea>
+        </section>
+      </section>
+    </main>
+
+    <noscript>This tool needs JavaScript enabled because all analysis runs in your browser.</noscript>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
